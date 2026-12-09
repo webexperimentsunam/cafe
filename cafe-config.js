@@ -13,19 +13,19 @@
 // ===== 1. MODO DE EJECUCIÓN =====
 // true: prueba de 3 rostros; false: tarea completa (1,192 rostros).
 // Para iniciar la recolección real, cambia true por false.
-window.CAFE_MODO_PRUEBA = true;
+window.CAFE_MODO_PRUEBA = false;
 
 // ===== 2. CHECKPOINTS =====
 // Cantidad de rostros antes de cada punto de control: de 1 a 200.
 // La meta de un profesor activa un punto de control adicional justo al alcanzarse.
-window.CAFE_TAMANO_BLOQUE = 25;
+window.CAFE_TAMANO_BLOQUE = 50;
 // Solo para probar la navegación entre checkpoints con 3 rostros.
 window.CAFE_TAMANO_BLOQUE_PRUEBA = 2;
 
 // ===== 3. CALIBRACIONES =====
 // Por defecto: cuatro comprobaciones de atención por cada 100 rostros.
 // La distribución es independiente de la frecuencia de checkpoints..
-window.CAFE_CALIBRACIONES_POR_100 = 5;
+window.CAFE_CALIBRACIONES_POR_100 = 3;
 window.CAFE_VENTANA_CALIBRACION = 100;
 
 // ===== 4. GRUPOS PARA PUNTOS EXTRA =====
@@ -33,7 +33,7 @@ window.CAFE_VENTANA_CALIBRACION = 100;
 // 'etiqueta' = nombre legible del grupo. El enlace contiene solo su clave.
 // A continuación hay ejemplos; reemplázalos por tus cursos reales.
 window.CAFE_CURSOS = {
-  'grupo-50':  { meta: 1192,  etiqueta: 'Grupo A' }
+  'grupo-50':  { meta: 200,  etiqueta: 'Grupo A' }
 };
 
 // ===== 5. GUARDADO / NOMBRE DE SESIÓN =====
