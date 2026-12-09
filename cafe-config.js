@@ -18,7 +18,7 @@ window.CAFE_MODO_PRUEBA = false;
 // ===== 2. CHECKPOINTS =====
 // Cantidad de rostros antes de cada punto de control: de 1 a 200.
 // La meta de un profesor activa un punto de control adicional justo al alcanzarse.
-window.CAFE_TAMANO_BLOQUE = 10;
+window.CAFE_TAMANO_BLOQUE = 50;
 // Solo para probar la navegación entre checkpoints con 3 rostros.
 window.CAFE_TAMANO_BLOQUE_PRUEBA = 2;
 
@@ -33,7 +33,7 @@ window.CAFE_VENTANA_CALIBRACION = 100;
 // 'etiqueta' = nombre legible del grupo. El enlace contiene solo su clave.
 // A continuación hay ejemplos; reemplázalos por tus cursos reales.
 window.CAFE_CURSOS = {
-  'grupo-50':  { meta: 25,  etiqueta: 'Grupo A' }
+  'grupo-50':  { meta: 200,  etiqueta: 'Grupo A' }
 };
 
 // ===== 5. GUARDADO / NOMBRE DE SESIÓN =====
